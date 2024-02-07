@@ -62,4 +62,21 @@ En el sistema tenemos que guardar esta info en configuracion -> generales al fin
 
 ![image](https://github.com/pos-cloud/system/assets/13305254/5be23e8b-4ab2-40ae-91b9-e70d7052ff7b)
 
+## Step 4 
 
+Necesitamos crear los webhook para eso vamos al postman y en la carpeta tienda nube.
+Primero cargamos las credenciales tanto token como appId y luego hacemos los post necesarios 
+
+`
+{
+   "event": "order/created",
+   "url": "https://api-tiendanube.poscloud.ar/orders/post-webhook"
+}
+`
+
+`
+{
+   "event": "order/updated",
+   "url": "https://api-tiendanube.poscloud.ar/orders/post-webhook"
+}
+`
