@@ -62,6 +62,11 @@ En el sistema tenemos que guardar esta info en configuracion -> generales al fin
 
 ![image](https://github.com/pos-cloud/system/assets/13305254/5be23e8b-4ab2-40ae-91b9-e70d7052ff7b)
 
+Ademas debemos configurar en el sistema
++ metodo de pago
++ metodo de entrega
++ tipo de transacción (asignar cliente default, consumidor final)
+
 ## Step 4 
 
 Necesitamos crear los webhook para eso vamos al postman y en la carpeta tienda nube.
