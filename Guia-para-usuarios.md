@@ -16,5 +16,6 @@ Ponemos como nombre poscloud y hacemos click en crear.
 
 ![image](https://github.com/pos-cloud/system/assets/13305254/8ca1aae3-9668-4c0c-9e4d-3d1f964521c9)
 
-Este paso nos va a devolver una contraseña que es la que se debe poner en configuracion -> generales. Luego actualizamos el sistema.
+Este paso nos va a devolver una contraseña que es la que se debe poner en configuracion -> generales. 
+Luego actualizamos el sistema.
 
