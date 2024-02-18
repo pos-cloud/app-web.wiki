@@ -1,4 +1,5 @@
-## Step 1
+# Tienda nube
+
 
 Iniciar session en https://partners.tiendanube.com/
 
@@ -32,7 +33,6 @@ Luego necesitamos la privacidad por ahora le ponemos cualquier cosa
 ![image](https://github.com/pos-cloud/system/assets/13305254/8deeecbb-49d5-4abc-b5ba-f34b32d31be4)
 
 
-## Step 2
 
 Necesitamos conectar la API y generar el token para eso en la misma aplicacion conectamos con la API para eso necesitamos obtener una URL que es la URL del cliente + el link de instalación 
 
@@ -56,7 +56,6 @@ Y por ultimo verificamos en el cliente que este instalada
 ![image](https://github.com/pos-cloud/system/assets/13305254/291f57ad-5899-4e77-b25c-f19fb49cb79b)
 
 
-## Step 3
 
 En el sistema tenemos que guardar esta info en configuracion -> generales al final de todo con los datos obtenidos anteriormente 
 
@@ -67,7 +66,6 @@ Ademas debemos configurar en el sistema
 + metodo de entrega
 + tipo de transacción (asignar cliente default, consumidor final)
 
-## Step 4 
 
 Necesitamos crear los webhook para eso vamos al postman y en la carpeta tienda nube.
 Primero cargamos las credenciales tanto token como appId y luego hacemos los post necesarios 
