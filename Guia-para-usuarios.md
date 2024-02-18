@@ -18,5 +18,3 @@ Ponemos como nombre poscloud y apretamos crear.
 
 Este paso nos va a devolver una contraseña que es la que se debe poner en configuracion -> generales. Luego de eso actualizamos el sistema.
 
-
-# Configurar carta digital
