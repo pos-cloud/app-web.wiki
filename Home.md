@@ -1,6 +1,6 @@
 ## What Is POS Cloud ?
 
-Pos cloud es un sistema punto de venta. Pensado para que se pueda adaptar a la necesidad de cualquier negocio. Nuestra principal ventaja que contamos con 2 formas de ventas.
+Pos cloud es un sistema punto de venta. Pensado para que se pueda adaptar a la necesidad de cualquier negocio. Nuestra principal ventaja es que contamos con 2 formas de ventas.
 
 Mostrador: Pensado para aquellos negocios que necesitan realizar una venta rapida desde un terminal. Con una excelente visualización de todos sus productos y la posibilidad de cargar cada producto leyendo codigo de barra ya sean estandar o creados por algun periferico como una balanza.
 
