@@ -9,4 +9,6 @@ Resto: Para todos aquellos restaurantes que necesitan tener una gestión de sus 
 APP mobile: ( en proceso )
 
 
+## Core POS Cloud
 
+Para una mejor organización dividimos las funcionalidades principales de cada negocio en los siguientes módulos: ventas, compras, stock, fondos y producción. Cada uno de estos va a tener su propia sección para profundizar en detalles. Lo mas importante del CORE es entender que cada accion para POS Cloud es una transaccion que la misma tiene un **tipo**. El tipo de transacción tiene cierta configuración que basado en ello la transacción creada va a tener un efecto u otro en el sistema.
