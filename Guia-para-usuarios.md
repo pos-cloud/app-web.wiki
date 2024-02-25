@@ -19,3 +19,4 @@ Ponemos como nombre poscloud y hacemos click en crear.
 Este paso nos va a devolver una contraseña que es la que se debe poner en configuracion -> generales. 
 Luego actualizamos el sistema.
 
+# Configurar outlook
