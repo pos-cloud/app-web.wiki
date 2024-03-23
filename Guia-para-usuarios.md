@@ -1,6 +1,7 @@
 # Importar tablas (producto, clientes/proveedores, inventario)
 
 Pos Cloud da la posibilidad de subir archivos xlxs (Microsoft Excel) para actualizar o crear registros. El mas usado es el de productos. Esta funcionalidad se encuentra en la cabecera de los listados que lo permiten.
+
 <img width="221" alt="image" src="https://github.com/pos-cloud/system/assets/13305254/3490ae40-bddf-49b1-b22a-6499e1c33a2a">
 
 Cada tabla tiene una configuration o pide diferentes datos para poder hacer la accion de importar. Pero todos tienen en comun el descargar modelo. 
