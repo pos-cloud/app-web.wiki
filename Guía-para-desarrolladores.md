@@ -83,3 +83,36 @@ Primero cargamos las credenciales tanto token como appId y luego hacemos los pos
    "url": "https://api-tiendanube.poscloud.ar/orders/post-webhook"
 }
 `
+
+# Componentes 
+
+Organización de componentes 
+
+Cada modelo va a tener una carpeta y dentro de la misma tenemos la siguiente estructura 
+
+model 
+
+/ crud
+
+/ list
+
+/ actions
+
+.model.ts
+
+.service.ts
+
+.module
+
+.interface.ts
+
+point
+
+Listado de pendientes que tiene la acción crear una transacción.
+
+reports
+
+Todos aquellos informes específicos 
+
+create-transaction
+menu
